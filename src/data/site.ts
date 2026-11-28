@@ -35,8 +35,8 @@ export const CHANNELS: Channel[] = [
   { label: 'Email', value: 'hello@example.com', placeholder: true },
   {
     label: 'GitHub',
-    value: 'feitandodatascience',
-    href: 'https://github.com/feitandodatascience',
+    value: 'tunganh-tran',
+    href: 'https://github.com/tunganh-tran',
   },
   { label: 'LinkedIn', value: 'Profile link to come', placeholder: true },
 ];

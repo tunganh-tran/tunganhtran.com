@@ -1,4 +1,4 @@
-# tung-anh-tran
+# tunganhtran.com
 
 Source of Tung Anh Tran's public portfolio site: a static [Astro](https://astro.build)
 site, English only.
